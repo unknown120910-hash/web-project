@@ -1,0 +1,32 @@
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+.MySuperHeroCard {
+    color:blue;
+    font: size 24px;
+    font-weight: bold;
+    text-shadow: 2px 2px skyblue;
+}
+.hero-Title {
+    font-style: italic;
+    color: navy;
+    text-transform: uppercase;
+}
+.hero-Name {
+text-decoration: underline;
+color:plum;
+text-transform: capitalize;
+font-size: 20px;
+}
+.hero-Description {
+    font-size: 16px;
+    color: grey;
+    text-transform: lowercase;
+}
+.hero-Strengths {
+    width: 200px;
+    height: auto;
+    border-radius: 10px;
+    transform: rotate(8deg);
+}
