@@ -1,0 +1,54 @@
+body {
+    text-align: center;
+    background-color: plum;
+    padding: 20px 20px 20px 20px;
+}
+.title {
+    color: white;
+    text-shadow: 2px 2px 4px pink;
+}
+h1+p {
+    color: black;
+    background-color: whitesmoke;
+    display: inline-block;
+    text-align: center;
+}
+ul {
+    margin-top: 20px;
+    padding: 0;
+}
+ul li {
+    margin: 10px 0;
+    padding: 10px;
+    background-color: lightblue;
+    border-radius: 15px;
+    color: burlywood;
+    list-style-type: none;
+    width: 200px;
+}
+ul li:nth-child(4n) {
+    background-color: pink;
+    color: whitesmoke;
+}
+.description {
+    color:crimson;
+    margin-top: 20px;
+    font-size: 30px;
+}
+.description::first-letter {
+    font-size: 50px;
+    font-weight: bold;
+}
+a {
+    color: yellow;
+    text-decoration: none;
+    border: 2px solid plum;
+    padding: 5px;
+    margin: 10px;
+    font-size: 20px;
+    border-radius: 10px;
+}
+a:hover {
+    color: plum;
+    background-color: yellow;
+}
