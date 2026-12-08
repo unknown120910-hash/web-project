@@ -1,0 +1,44 @@
+body {
+    background-color: #f0f0f0;
+    color: plum;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    
+}
+.fact-file {
+    background-color: yellow;
+    width: 300px;
+    height: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 4px solid forestgreen;
+}
+.animal-name {
+    font-size: 24px;
+    font-weight: bold;
+    font-style: italic;
+    color: limegreen;
+}
+.detail {
+    font-size: 18px;
+    color: darkslategray;
+    font-style: italic;
+    font-weight: bold;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+    }
+.cool-fact {
+    font-size: 20px;
+    color: darkorange;
+    font-style: italic;
+    font-weight: bold;
+    text-decoration: underline;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    border-radius: 10px;
+}
+.fact-file p:nth-child(2)
+{
+    background-color: lightblue;
+    border-color: darkblue;
+}
